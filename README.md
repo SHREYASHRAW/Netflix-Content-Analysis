@@ -1,23 +1,58 @@
-# 🎬 Netflix Content Analysis
+<p align="center">
+  <img src="assets/github_banner.png" alt="Netflix Content Analysis Banner" width="100%">
+</p>
+
+<h1 align="center">🎬 Netflix Content Analysis</h1>
+
+<p align="center">
+  <strong>A Professional Exploratory Data Analysis (EDA) Project</strong><br>
+  Built using <b>Python</b>, <b>Pandas</b>, <b>NumPy</b>, and <b>Matplotlib</b><br>
+  to uncover business insights from Netflix's global content catalog.
+</p>
 
 <p align="center">
 
-# Exploratory Data Analysis using Python, Pandas, NumPy & Matplotlib
-
-A portfolio-ready data analytics project that transforms Netflix's content dataset into meaningful business insights through data cleaning, feature engineering, exploratory data analysis, and visualization.
-
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)
-![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?logo=git)
-![License](https://img.shields.io/badge/License-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
 
 </p>
 
 ---
 
-# 📖 Project Overview
+## 🌟 Project Highlights
+
+| Feature | Description |
+|---------|-------------|
+| 📊 Dataset Size | **8,807 Netflix Titles** |
+| 🎬 Content Types | **Movies & TV Shows** |
+| 🌍 Countries | **748** |
+| 🎭 Genres | **514** |
+| 📈 Visualizations | **14 Professional Charts** |
+| 🛠️ Tech Stack | **Python, Pandas, NumPy, Matplotlib** |
+| 💼 Focus | **Exploratory Data Analysis & Business Insights** |
+
+---
+## 🌟 Project Highlights
+
+| Feature | Description |
+|---------|-------------|
+| 📊 Dataset Size | **8,807 Netflix Titles** |
+| 🎬 Content Types | **Movies & TV Shows** |
+| 🌍 Countries | **748** |
+| 🎭 Genres | **514** |
+| 📈 Visualizations | **14 Professional Charts** |
+| 🛠️ Tech Stack | **Python, Pandas, NumPy, Matplotlib** |
+| 💼 Focus | **Exploratory Data Analysis & Business Insights** |
+
+
+---
+
+## 📖 Business Problem
 
 Netflix has one of the world's largest streaming libraries containing thousands of Movies and TV Shows from different countries, genres and audience categories.
 
@@ -99,28 +134,16 @@ Netflix-Content-Analysis/
 
 ---
 
-# 🔄 Project Workflow
+## 🔄 Project Workflow
 
-```text
-Raw Netflix Dataset
-        │
-        ▼
-Dataset Inspection
-        │
-        ▼
-Data Cleaning
-        │
-        ▼
-Feature Engineering
-        │
-        ▼
-Exploratory Data Analysis
-        │
-        ▼
-Advanced Analytics
-        │
-        ▼
-Business Insights
+```mermaid
+flowchart LR
+    A[Raw Dataset] --> B[Dataset Inspection]
+    B --> C[Data Cleaning]
+    C --> D[Feature Engineering]
+    D --> E[Exploratory Data Analysis]
+    E --> F[Advanced Analytics]
+    F --> G[Business Insights]
 ```
 
 ---
@@ -179,38 +202,45 @@ The dataset contains the following information:
 * Correlation Analysis
 
 ---
+## 💼 Business Insights & Recommendations
 
-# 📊 Project Visualizations
+## 1️⃣ Movies vs TV Shows
 
-## 1. Movies vs TV Shows
+<p align="center">
+  <img src="images/01_movies_vs_tvshows.png" alt="Movies vs TV Shows" width="800"/>
+</p>
 
-```markdown
-![Movies vs TV Shows](images/01_movies_vs_tvshows.png)
-```
-
----
-
-## 2. Content Added by Year
-
-```markdown
-![Content Added by Year](images/02_content_added_by_year.png)
-```
+**Insight:** Movies constitute the majority of Netflix's content library, significantly outnumbering TV Shows.
 
 ---
 
-## 3. Top Producing Countries
+## 2️⃣ Content Added by Year
 
-```markdown
-![Top Countries](images/03_top_countries.png)
-```
+<p align="center">
+  <img src="images/02_content_added_by_year.png" alt="Content Added by Year" width="800"/>
+</p>
+
+**Insight:** Netflix experienced rapid content growth after 2015, reflecting its aggressive global expansion strategy.
 
 ---
 
-## 4. Genre Comparison
+## 3️⃣ Top Producing Countries
 
-```markdown
-![Genre Comparison](images/14_genre_comparison_usa_india.png)
-```
+<p align="center">
+  <img src="images/03_top_countries.png" alt="Top Producing Countries" width="800"/>
+</p>
+
+**Insight:** The United States contributes the highest number of titles, followed by India and the United Kingdom.
+
+---
+
+## 4️⃣ Genre Comparison (USA vs India)
+
+<p align="center">
+  <img src="images/14_genre_comparison_usa_india.png" alt="Genre Comparison USA vs India" width="800"/>
+</p>
+
+**Insight:** While Drama dominates both countries, the distribution of genres differs considerably, highlighting regional content preferences.
 
 > Replace the code blocks above with actual Markdown image links after confirming the images display correctly in your repository.
 
