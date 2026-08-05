@@ -2,7 +2,7 @@
   <img src="assets/github_banner.png" alt="Netflix Content Analysis Banner" width="100%">
 </p>
 
-<h1 align="center">🎬 Netflix Content Analysis</h1>
+<h1 align="center"># 🎬 Netflix Content Analysis: End-to-End Data Analytics Project using Python & Power BI</h1>
 
 <p align="center">
   <strong>A Professional Exploratory Data Analysis (EDA) Project</strong><br>
@@ -57,14 +57,34 @@
 
 ---
 
+## 📖 Project Overview
+
+This project presents an end-to-end data analytics solution built using the Netflix Movies and TV Shows dataset. The objective is to transform raw streaming data into meaningful business insights through data cleaning, exploratory data analysis (EDA), feature engineering, and interactive business intelligence dashboards.
+
+The project combines Python for data preprocessing and analysis with Power BI for interactive dashboard development. The final solution enables users to explore Netflix's content library through dynamic visualizations, uncover trends in content distribution, and derive actionable insights related to genres, ratings, production countries, release patterns, and content duration.
+
+The project demonstrates the complete analytics workflow—from raw data to executive-level reporting—making it suitable as a portfolio project for Data Analyst, Business Analyst, and Business Intelligence roles.
+---
+## 📊 Dashboard Preview
+
+The Power BI dashboard consists of two interactive pages designed to provide executive-level insights and detailed content analysis of Netflix's global content catalog.
+
+![Netflix Content Analysis Dashboard](dashboard/dashboard_preview.png)
+
 ## 📖 Business Problem
 
-Netflix has one of the world's largest streaming libraries containing thousands of Movies and TV Shows from different countries, genres and audience categories.
+Streaming platforms generate massive volumes of content-related data that can be leveraged to understand catalog composition, audience targeting, and content distribution strategies. However, raw datasets alone do not provide meaningful business insights without proper analysis and visualization.
 
-The objective of this project is to explore Netflix's catalog using Exploratory Data Analysis (EDA) to uncover meaningful patterns, understand content trends, and generate business insights through data visualization.
+This project aims to analyze Netflix's global content catalog by answering key business questions such as:
 
-This project follows an end-to-end analytics workflow similar to what is commonly performed in industry.
+- How has Netflix's content library grown over time?
+- Which countries contribute the most content?
+- What are the most popular genres?
+- Which audience ratings dominate the platform?
+- How are Movies and TV Shows distributed?
+- What trends exist in release years, durations, and TV show seasons?
 
+The insights generated through this analysis can support strategic decisions related to content acquisition, regional expansion, audience segmentation, and content planning.
 ---
 
 # 🎯 Project Objectives
@@ -208,6 +228,17 @@ The dataset contains the following information:
 * Correlation Analysis
 
 ---
+## 📈 Power BI Dashboard
+
+### Executive Overview
+
+![Executive Overview](dashboard/executive_overview.png)
+
+### Content Insights
+
+![Content Insights](dashboard/content_insights.png)
+---
+
 # 📊 Key Visualizations
 
 The following visualizations summarize the most important findings from the exploratory data analysis.
