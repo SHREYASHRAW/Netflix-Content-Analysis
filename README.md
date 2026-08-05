@@ -67,7 +67,7 @@ The project demonstrates the complete analytics workflow—from raw data to exec
 ## 📊 Dashboard Preview
 
 <p align="center">
-  <img src="dashboard/dashboard_preview.png" alt="Dashboard Preview">
+  <img src="dashboard/dashboard preview.png" alt="Dashboard Preview">
 </p>
 
 ---
@@ -75,7 +75,7 @@ The project demonstrates the complete analytics workflow—from raw data to exec
 ## 📈 Executive Overview
 
 <p align="center">
-  <img src="dashboard/executive_overview.png" alt="Executive Overview">
+  <img src="dashboard/Executive overview.png" alt="Executive Overview">
 </p>
 
 ---
@@ -83,7 +83,7 @@ The project demonstrates the complete analytics workflow—from raw data to exec
 ## 📊 Content Insights
 
 <p align="center">
-  <img src="dashboard/content_insights.png" alt="Content Insights">
+  <img src="dashboard/Content Insights.png" alt="Content Insights">
 </p>
 
 ## 📖 Business Problem
