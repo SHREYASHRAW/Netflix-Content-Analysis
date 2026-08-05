@@ -60,16 +60,31 @@
 ## 📖 Project Overview
 
 This project presents an end-to-end data analytics solution built using the Netflix Movies and TV Shows dataset. The objective is to transform raw streaming data into meaningful business insights through data cleaning, exploratory data analysis (EDA), feature engineering, and interactive business intelligence dashboards.
-
 The project combines Python for data preprocessing and analysis with Power BI for interactive dashboard development. The final solution enables users to explore Netflix's content library through dynamic visualizations, uncover trends in content distribution, and derive actionable insights related to genres, ratings, production countries, release patterns, and content duration.
-
 The project demonstrates the complete analytics workflow—from raw data to executive-level reporting—making it suitable as a portfolio project for Data Analyst, Business Analyst, and Business Intelligence roles.
 ---
+
 ## 📊 Dashboard Preview
 
-The Power BI dashboard consists of two interactive pages designed to provide executive-level insights and detailed content analysis of Netflix's global content catalog.
+<p align="center">
+  <img src="dashboard/dashboard_preview.png" alt="Dashboard Preview">
+</p>
 
-![Netflix Content Analysis Dashboard](dashboard/dashboard_preview.png)
+---
+
+## 📈 Executive Overview
+
+<p align="center">
+  <img src="dashboard/executive_overview.png" alt="Executive Overview">
+</p>
+
+---
+
+## 📊 Content Insights
+
+<p align="center">
+  <img src="dashboard/content_insights.png" alt="Content Insights">
+</p>
 
 ## 📖 Business Problem
 
@@ -228,23 +243,12 @@ The dataset contains the following information:
 * Correlation Analysis
 
 ---
-## 📈 Power BI Dashboard
-
-### Executive Overview
-
-![Executive Overview](dashboard/executive_overview.png)
-
-### Content Insights
-
-![Content Insights](dashboard/content_insights.png)
----
 
 # 📊 Key Visualizations
 
 The following visualizations summarize the most important findings from the exploratory data analysis.
 
 ---
-
 
 ## 1️⃣ Movies vs TV Shows
 
